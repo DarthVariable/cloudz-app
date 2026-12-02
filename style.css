@@ -58,6 +58,9 @@ h1 {
 
 .date { margin: 0 0 32px; font-size: 15px; }
 
+.store { display: inline-block; margin: -16px 0 32px; }
+.store img { display: block; width: auto; height: 50px; }
+
 section {
   background: var(--card);
   border-radius: 20px;
